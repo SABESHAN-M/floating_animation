@@ -1,0 +1,61 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  padding: 0 var(--space-6) var(--space-4) var(--space-4);
+  background: transparent;
+  pointer-events: none;
+}
+
+.app-shell--left {
+  align-items: flex-start;
+  padding: 0 var(--space-4) var(--space-4) var(--space-6);
+}
+
+.app-shell--center {
+  align-items: center;
+  padding: 0 var(--space-4) var(--space-4);
+}
+
+.app-shell--right {
+  align-items: flex-end;
+  padding: 0 var(--space-6) var(--space-4) var(--space-4);
+}
+
+.interactive-hit {
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

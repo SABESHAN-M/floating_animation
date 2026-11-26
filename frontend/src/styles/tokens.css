@@ -1,0 +1,49 @@
+:root {
+  /* Color palette — Warm Cream & Soft Terracotta/Teal */
+  --color-bg-panel: rgba(255, 250, 242, 0.94);
+  --color-bg-surface: rgba(247, 239, 228, 0.96);
+  --color-bg-surface-hover: rgba(239, 226, 209, 0.98);
+  --color-border-subtle: rgba(148, 123, 96, 0.26);
+  --color-border-focus: #0f766e;
+
+  --color-text-primary: #271e16;
+  --color-text-secondary: #6b5a4a;
+  --color-text-inverse: #fffaf2;
+
+  --color-accent: #0f766e;
+  --color-accent-hover: #0d9488;
+  --color-accent-active: #115e59;
+  --color-accent-glow: rgba(15, 118, 110, 0.22);
+  --color-danger: #c82848;
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.95rem;
+  --text-lg: 1.05rem;
+
+  /* Shadows */
+  --shadow-orb: 0 10px 24px rgba(74, 52, 32, 0.22), 0 0 18px var(--color-accent-glow);
+  --shadow-panel: 0 18px 40px rgba(74, 52, 32, 0.16), 0 2px 10px rgba(74, 52, 32, 0.08);
+
+  /* Motion */
+  --ease-out-cubic: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-micro: 180ms;
+  --duration-panel: 260ms;
+}

@@ -1,0 +1,15 @@
+[project]
+name = "floation-icon-backend"
+version = "0.1.0"
+description = "FastAPI backend for the Floating Desktop AI Animation Shortcut"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "pydantic>=2.9.0",
+  "pydantic-settings>=2.6.0",
+  "python-dotenv>=1.0.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
